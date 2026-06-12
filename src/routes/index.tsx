@@ -2,16 +2,6 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Mail, Phone, Github, Linkedin, ArrowUpRight, MapPin } from "lucide-react";
 
 export const Route = createFileRoute("/")({
-  head: () => ({
-    meta: [
-      { title: "Ammar Ansari — Backend Engineer" },
-      {
-        name: "description",
-        content:
-          "Backend engineer specializing in scalable APIs, distributed systems, and cloud-native infrastructure with Python, Go, PostgreSQL and AWS.",
-      },
-    ],
-  }),
   component: Portfolio,
 });
 
