@@ -8,7 +8,7 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Backend engineer specializing in scalable APIs, distributed systems, and cloud-native infrastructure with Python, Go, PostgreSQL and GCP.",
+          "Backend engineer specializing in scalable APIs, distributed systems, and cloud-native infrastructure with Python, Go, PostgreSQL and AWS.",
       },
     ],
   }),
