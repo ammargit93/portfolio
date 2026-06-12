@@ -61,7 +61,7 @@ const PROJECTS = [
       "Concurrent-safe read/write paths via mutexes and background WAL processing.",
       "Go SDK enabling programmatic access for external services.",
     ],
-    href: "https://github.com/",
+    href: "https://github.com/ammargit93/EmberDB",
   },
   {
     name: "ReviewBot",
@@ -73,7 +73,7 @@ const PROJECTS = [
       "RAG architecture enabling semantic search and conversational repo Q&A.",
       "Session-based chats with per-session memory to preserve context.",
     ],
-    href: "https://github.com/",
+    href: "https://github.com/ammargit93/ReviewBot",
   },
   {
     name: "SecretsVault",
@@ -85,7 +85,7 @@ const PROJECTS = [
       "JWT auth and RBAC (RD, WR, RDWR) for fine-grained service authorization.",
       "In-memory caching and async audit logging with Go channels; Dockerized Postgres.",
     ],
-    href: "https://github.com/",
+    href: "https://github.com/ammargit93/secretsvault",
   },
 ];
 
@@ -300,9 +300,8 @@ function Projects() {
             href={p.href}
             target="_blank"
             rel="noreferrer"
-            className={`group relative flex flex-col rounded-lg border border-border bg-surface p-6 transition-all hover:-translate-y-0.5 hover:border-primary/50 sm:p-7 ${
-              i === 0 ? "md:col-span-2" : ""
-            }`}
+            className={`group relative flex flex-col rounded-lg border border-border bg-surface p-6 transition-all hover:-translate-y-0.5 hover:border-primary/50 sm:p-7 ${i === 0 ? "md:col-span-2" : ""
+              }`}
             style={{ boxShadow: "var(--shadow-card)" }}
           >
             <div className="flex items-start justify-between gap-4">
@@ -418,8 +417,8 @@ function Contact() {
           <Mail className="h-4 w-4" /> ammar.ice98@gmail.com
         </a>
         <div className="mt-8 flex justify-center gap-3">
-          <SocialLink href="https://github.com/" icon={<Github className="h-4 w-4" />} label="GitHub" />
-          <SocialLink href="https://linkedin.com/" icon={<Linkedin className="h-4 w-4" />} label="LinkedIn" />
+          <SocialLink href="https://github.com/ammargit93" icon={<Github className="h-4 w-4" />} label="GitHub" />
+          <SocialLink href="https://www.linkedin.com/in/mohammed-ammar-ansari-03a4a9287/" icon={<Linkedin className="h-4 w-4" />} label="LinkedIn" />
         </div>
       </div>
     </section>
@@ -445,7 +444,7 @@ function Footer() {
     <footer className="border-t border-border/60 py-10">
       <div className="text-mono mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-3 px-6 text-xs text-muted-foreground sm:px-8">
         <span>© {new Date().getFullYear()} Ammar Ansari</span>
-        <span>Built with care · Go · Python · TanStack</span>
+        <span>Built with care · Go · Python · TypeScript · TanStack Router</span>
       </div>
     </footer>
   );
